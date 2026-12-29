@@ -15,13 +15,3 @@ If you cannot read an agent's conversations, say so in the report. If no agent h
 ```
 
 If your scheduled tasks are separate from your main conversation, make sure your primary agent can see the report and the saved log when you approve changes, so it can apply them in a later conversation.
-
-
-
-
-
-
-
-
-
-
